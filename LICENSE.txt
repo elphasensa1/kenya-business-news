@@ -1,0 +1,20 @@
+
+---
+
+## ✅ LICENSE
+
+For GitHub open-source, **MIT License** is simple and permissive.  
+
+You can create a file `LICENSE` and copy the MIT text from:  
+[https://opensource.org/licenses/MIT](https://opensource.org/licenses/MIT)
+
+---
+
+Once this folder is ready:
+
+1. Initialize Git:
+
+```cmd
+git init
+git add .
+git commit -m "Initial commit: Kenya Business News Scraper"
